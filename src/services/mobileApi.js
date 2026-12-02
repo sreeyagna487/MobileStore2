@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/mobiles";
+const API_URL = "https://mobilestore2-3.onrender.com/";
 
 export const getMobiles = async () => {
   const response = await fetch(API_URL);
